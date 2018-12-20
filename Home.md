@@ -10,5 +10,6 @@ Welcome to the Bibliographie wiki!
 
 - BERCHON, Mathilde, LYUT, Bertier, 2013, L’impression 3D. Paris : Eyrolles. ISBN : 978-2-212-13522-0
 
+- KAZIUNAS FRANCE, A.; BERCHON, M. Pratique de l’impression 3D. [s.l.] : Paris : Eyrolles. DL 2014, cop. 2015., 2014
 
 
